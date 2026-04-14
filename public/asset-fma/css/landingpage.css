@@ -1,0 +1,314 @@
+body
+	{
+		background-color: #f4f4f7;
+	}
+.nav-link
+	{
+		color: #394071;
+
+	}
+.navbar-fixed-top.scrolled {
+  background-color: #fff !important;
+  position:fixed;
+  transition: background-color 0.5s ease;
+  transition-delay: 0.7s;
+  z-index: 1000;
+}
+#navbar1
+	{
+		/*position: relative;*/
+		width:100%;
+		background-color: white;
+		/*display: block;*/
+	    /*transition: top 0.8s;*/
+	    /*background-color: transparent;*/
+	    /*background-color: #4d5c6b!important;*/
+	}
+#navbar
+	{
+		/*position: relative;*/
+		width:100%;
+		background-color: transparent;
+		/*background-color: white;*/
+		/*display: block;*/
+	    /*transition: top 0.8s;*/
+	    /*background-color: transparent;*/
+	    /*background-color: #4d5c6b!important;*/
+	}
+.navbar-toggler
+	{
+		color: blue;
+	}
+#mainimg
+	{
+		width:650px; 
+		/*margin-left: 100px; */
+		margin-top: 10px;
+		height: 500px;
+		padding-left: 50px;
+		padding-right: 30px;
+		/*padding-left: 50px;*/
+		/*padding-left: 54PX;
+		padding-right: 20px;*/
+	}
+/*@media only screen and (max-width: 500px) {
+ #mainimg {
+    width: 400px;
+  }
+}*/
+#form
+	{
+		margin-top: 10px;
+		 background-color:#ffffff;
+		border-radius: 25px;
+		 height: 520px;
+
+
+	}
+#applyfor
+	{
+		 text-align: center;
+		 margin-top:5px;
+		 color:  #1f63ac;
+		 font-size: 25px;
+	}
+#lname
+	{
+		 text-align: center;
+		 margin-top: 10px;
+		 color: #71769b;
+		 font-size: 20px;
+		 margin-bottom: -2px;
+	}
+#lcompany
+    {
+    	text-align: center;
+         margin-top: 10px;
+    	color: #71769b;
+    	font-size: 20px;
+    	margin-bottom: 2px;
+    }
+#name
+	{
+		border-radius: 20px;
+		background-color: #d8d9e3;
+		font-size: 20px;
+		margin-bottom: -2px;
+	}
+#company
+	{
+		border-radius: 20px;
+		background-color: #d8d9e3;
+		font-size: 20px;
+		margin-bottom: -2px;
+	}
+#business
+	{
+		border-radius: 20px;
+		background-color: #d8d9e3;
+		font-size: 20px;
+		margin-bottom: -2px;
+	}
+#description
+	{
+		border-radius: 20px;
+		background-color: #d8d9e3;
+		font-size: 20px;
+		margin-bottom: -2px;
+	}	
+#submite
+	{
+		border-radius: 20px; 
+		width: 160px;
+		margin-top: 10px;
+		/*margin-left: 140px;*/
+		background-color: #1f63ac;
+	}
+	.row-margin{
+		margin-right: 0px!important;
+		margin-left: 0px!important;
+	}
+	.row{
+		margin-right: 0px!important;
+		margin-left: 0px!important;
+	}
+/*@media only screen and (max-width: 1200px) {
+ #submite {
+    margin-left: 120px;
+  }
+}*/
+/*@media only screen and (max-width: 500px) and (min-width: 200px)  {
+
+#submite {
+    margin-left: px;
+  }
+}*/
+#helpingbusiness
+	{
+		color: #1f63ac; 
+		margin-top: 70px;
+		 text-align: center;
+	}		
+#helpingpera
+	{
+		text-align: center;
+		color: #888;
+		font-size: 20px;
+		margin-top: 15px;
+		/* font-weight: 400; */
+	}
+.btn
+	{
+		border-radius: 20px;
+		 width: 260px; 
+		 height: 40px; 
+		 margin-top: 20px;
+		background-color: #1f63ac;
+	}
+#img1
+	{
+		background-color: white;
+		 width:100%;height: 200px;
+		  border-radius: 10px; 
+		  /* margin-left: -30px; */
+	}
+#imgall
+	{
+	 background-color: white;
+	  width:100%;
+	  height: 200px;
+	   border-radius: 10px; 
+	   /* margin-left: 30px;" */
+	}
+#imgdiv
+	{
+		text-align: center;
+		margin-top: 20px;
+	}
+#imgdiv1
+	{
+		text-align: center;
+		 margin-top: 5px;
+	}
+#solution
+	{
+		background-color: #1f63ac;
+		 height: 50px;
+		  margin-top: -20px;
+		   text-align: center;
+	}
+#soldiv1
+	{
+		background-color: #1f63ac;
+		 height: 15px;
+	}
+#soldiv2
+	{
+		height: 70px;
+		background-color: white;
+		margin-bottom: 20px;
+		 text-align: center;
+	}
+#clientimg
+	{
+		width: 120px;
+		 margin-top: 20px;
+	}
+.fa {
+  padding: 20px;
+  font-size: 30px;
+  width:60px;
+  text-align: center;
+  text-decoration: none;
+  
+  border-radius:50%
+}
+
+.fa:hover {
+    opacity: 0.7;
+}
+
+.fa-facebook {
+  background: #3B5998;
+  color: white;
+}
+.fa-google {
+  background: #dd4b39;
+  color: white;
+}
+
+.fa-linkedin {
+  background: #007bb5;
+  color: white;
+}
+.fa-instagram {
+  background: #125688;
+  color: white;
+}
+@media only screen and (max-width: 500px) {
+#mainimg
+	{
+    
+    margin-left:15px!important;
+    
+	}
+}
+#imgall10
+	{
+	 background-color: white;
+	  width:100%;
+	  height: 50px;
+	   border-radius: 10px; 
+	   margin-top: -30px;
+	}
+
+#imgdiv10
+	{
+		text-align: center;
+		margin-top: 10px;
+	}
+	#soldiv22
+	{
+		height: 70px;
+		background-color: white;
+		/*margin-bottom: 20px;*/
+		 /*text-align: center;*/
+	}
+
+
+
+
+ /*jssor slider loading skin spin css*/
+        .jssorl-009-spin img {
+            animation-name: jssorl-009-spin;
+            animation-duration: 1.6s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+
+        @keyframes jssorl-009-spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+		@media (min-width: 992px) {
+			.col-lg-3-1 {
+				-ms-flex: 0 0 33.333333%;
+				flex: 0 0 33.333333%;
+				max-width: 31.333333%  !important;
+			}
+		}
+   
+
+@media only screen and (max-width: 600px) {
+	.h5, h5 {
+		font-size: 1rem;
+	}
+
+	#helpingpera {
+		text-align: center;
+		font-size: 17px;
+		margin-top: 10px;
+		font-weight: 600;
+	}
+}
