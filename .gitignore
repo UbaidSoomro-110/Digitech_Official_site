@@ -20,3 +20,8 @@ Thumbs.db
 /.idea
 /.vscode
 /bootstrap/cache/*.php
+
+public/img/*.zip
+public/img/*.rar
+*.zip
+*.rar
